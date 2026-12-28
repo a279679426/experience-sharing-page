@@ -1,15 +1,21 @@
-# experience-sharing-page
+# Two Career Paths in the AI Era
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Static presentation webpage.**
+A ten-slide presentation in Chinese about two career paths, employment and independent publishing, illustrated through competitions and agent development.
 
-Open the presentation page locally to explore the static layout.
+![Opening slide and navigation controls](docs/preview.png)
 
-## Getting started
+## Present the deck
 
-Open the HTML file in a browser.
+Download and open 演讲.html in a browser. The deck includes navigation, speaker notes and an overview.
 
-## Project entry point
+Use the arrow keys to navigate, O for the overview, N for speaker notes and F for fullscreen. Try jumping to a specific slide before presenting.
 
-[演讲.html](%E6%BC%94%E8%AE%B2.html)
+## Usage notes
+
+Content and styles live in a single HTML file. Check wrapping and notes at the target projector size after editing.
+
+## Files and resources
+
+[演讲.html](%E6%BC%94%E8%AE%B2.html) · [check.cjs](check.cjs)
