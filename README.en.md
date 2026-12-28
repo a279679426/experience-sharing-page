@@ -1,6 +1,8 @@
 # Two Career Paths in the AI Era
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/experience-sharing-page.html)
+
+## How can a CS graduate compare AI engineering jobs with a creator career?
 
 A ten-slide presentation in Chinese about two career paths, employment and independent publishing, illustrated through competitions and agent development.
 

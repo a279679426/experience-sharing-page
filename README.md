@@ -1,6 +1,8 @@
 # AI 时代的两条成长路径
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/experience-sharing-page.html)
+
+## 计算机专业毕业，怎么比较 AI 求职和自媒体创业？
 
 十页中文演讲，围绕求职和自媒体创业两条路径，串起比赛、Agent 开发和内容实践的经历。
 
